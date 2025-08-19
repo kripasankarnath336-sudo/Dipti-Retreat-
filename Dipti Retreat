@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic SEO -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dipti Retreat Kaziranga, Golaghat Assam | Rooms from ₹2500 | Call 9954997313, 7637937009</title>
+  <meta name="description" content="Homestay Lodge near Kaziranga (Diring Chariali), Golaghat, Assam. AC rooms with attached washroom. Single ₹2500, Double ₹3000. Easy booking by phone." />
+  <meta name="keywords" content="Homestay Kaziranga, lodge in Golaghat, homestay Assam, Kaziranga National Park stay, budget homestay Kaziranga, Diring Chariali stay" />
+  <link rel="canonical" href="https://www.example.com/" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Homestay Lodge – Kaziranga, Golaghat Assam" />
+  <meta property="og:description" content="AC rooms with attached washroom near Kaziranga. Single ₹2500, Double ₹3000. Call to book: 9954997313 / 7637937009." />
+  <meta property="og:image" content="https://via.placeholder.com/1200x630.png?text=Homestay+Lodge+Kaziranga" />
+  <meta property="og:url" content="https://www.example.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Favicon (optional: replace with your own) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🏡</text></svg>">
+
+  <!-- Styles (lightweight, responsive) -->
+  <style>
+    :root {
+      --brand:#0e7a57; /* deep green */
+      --brand-2:#165d4a; /* darker green */
+      --text:#233;
+      --muted:#65737e;
+      --bg:#f7faf9;
+      --card:#ffffff;
+      --shadow:0 10px 30px rgba(0,0,0,0.07);
+      --radius:18px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji'; color:var(--text); background:var(--bg); }
+    a { color:var(--brand); text-decoration: none; }
+    img { max-width:100%; display:block; border-radius: 14px; }
+
+    /* Layout */
+    .container { width:min(1150px, 92%); margin-inline:auto; }
+    header { position:sticky; top:0; z-index:50; backdrop-filter: blur(8px); background:rgba(247,250,249,.85); box-shadow: 0 2px 10px rgba(0,0,0,0.04); }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.3px; }
+    .brand-badge { width:38px; height:38px; display:grid; place-items:center; background:var(--brand); color:#fff; border-radius:12px; box-shadow: var(--shadow); font-size:20px; }
+    nav ul { display:flex; gap:18px; padding:0; margin:0; list-style:none; }
+    nav a { padding:10px 12px; border-radius: 10px; font-weight:600; color:#17423a; }
+    nav a:hover { background:#e9f3ef; }
+    .cta { display:inline-flex; align-items:center; gap:10px; padding:10px 14px; background:var(--brand); color:#fff; border-radius:12px; font-weight:700; box-shadow: var(--shadow); }
+    .cta:hover { background:var(--brand-2); }
+
+    /* Hero */
+    .hero { display:grid; grid-template-columns: 1.2fr 1fr; gap:32px; align-items:center; padding:60px 0; }
+    .hero h1 { font-size: clamp(32px, 4vw, 46px); line-height:1.1; margin:0 0 14px; }
+    .tag { display:inline-block; background:#e9f3ef; color:#0e7a57; padding:6px 10px; border-radius:999px; font-weight:700; font-size:12px; letter-spacing:.4px; text-transform:uppercase; }
+    .hero p { color:var(--muted); font-size:18px; }
+    .hero-card { background:var(--card); padding:16px; border-radius:var(--radius); box-shadow: var(--shadow); }
+    .hero-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+
+    /* Sections */
+    section { padding:60px 0; }
+    .section-title { font-size: clamp(26px, 3vw, 34px); margin:0 0 18px; }
+    .grid-3 { display:grid; grid-template-columns: repeat(3, 1fr); gap:20px; }
+    .grid-2 { display:grid; grid-template-columns: repeat(2, 1fr); gap:20px; }
+    .card { background:var(--card); padding:20px; border-radius:var(--radius); box-shadow: var(--shadow); }
+    .muted { color:var(--muted); }
+
+    .price { font-size:22px; font-weight:900; color:#0e7a57; }
+
+    /* Footer */
+    footer { background:#0f2a24; color:#cfe7df; padding:30px 0; margin-top: 30px; }
+    footer a { color:#d0fff0; }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero { grid-template-columns:1fr; }
+      .grid-3 { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+      nav ul { display:none; }
+    }
+  </style>
+
+  <!-- Structured Data: LodgingBusiness + FAQs -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LodgingBusiness",
+    "name": "Homestay Lodge",
+    "description": "AC rooms with attached washroom near Kaziranga (Diring Chariali), Golaghat, Assam. Single ₹2500, Double ₹3000. Call to book.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Diring Chariali, Kaziranga",
+      "postalCode": "785609",
+      "addressLocality": "Golaghat",
+      "addressRegion": "Assam",
+      "addressCountry": "IN"
+    },
+    "telephone": ["+91-9954997313","+91-7637937009"],
+    "priceRange": "₹2500–₹3000",
+    "amenityFeature": [
+      {"@type":"LocationFeatureSpecification","name":"Air Conditioning","value": true},
+      {"@type":"LocationFeatureSpecification","name":"Attached Washroom","value": true},
+      {"@type":"LocationFeatureSpecification","name":"Food Service","value": false}
+    ],
+    "url": "https://www.example.com/",
+    "hasMap": "https://www.google.com/maps?q=Kaziranga+Diring+Chariali+Golaghat+Assam"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you provide food?",
+        "acceptedAnswer": {"@type": "Answer", "text": "We currently do not provide food. There are local eateries nearby and we’re happy to guide you."}
+      },
+      {
+        "@type": "Question",
+        "name": "How can I book a room?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Call or WhatsApp +91 9954997313 or +91 7637937009. You can also use the contact form on this page."}
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-badge">🏡</div>
+        <div>
+          <div style="font-size:18px">Homestay Lodge</div>
+          <div style="font-size:12px; color:var(--muted);">Kaziranga • Golaghat, Assam</div>
+        </div>
+      </div>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#rooms">Rooms & Rates</a></li>
+          <li><a href="#amenities">Amenities</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#location">Location</a></li>
+          <li><a href="#contact" class="cta">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="container hero" id="home">
+      <div>
+        <span class="tag">Near Kaziranga • Diring Chariali</span>
+        <h1>Stay close to the wild at <em>Homestay Lodge</em></h1>
+        <p>Comfortable AC rooms with attached washrooms in Kaziranga (Diring Chariali), Golaghat, Assam. Ideal base for Kaziranga National Park safaris and local sightseeing.</p>
+        <p class="muted">Call to book: <a href="tel:+919954997313">+91 9954997313</a> • <a href="tel:+917637937009">+91 7637937009</a></p>
+        <div style="display:flex; gap:12px; margin-top:12px;">
+          <a class="cta" href="#rooms" aria-label="See rooms and prices">See Rooms & Prices</a>
+          <a class="cta" href="#contact" style="background:#143a31" aria-label="Go to booking">Book Now</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-grid">
+          <img loading="lazy" src="https://via.placeholder.com/640x420.png?text=Homestay+Lodge+Exterior" alt="Homestay Lodge exterior near Kaziranga" />
+          <img loading="lazy" src="https://via.placeholder.com/640x420.png?text=Comfortable+AC+Room" alt="Comfortable AC room with attached washroom" />
+          <img loading="lazy" src="https://via.placeholder.com/640x420.png?text=Clean+Attached+Washroom" alt="Clean attached washroom in the room" />
+          <img loading="lazy" src="https://via.placeholder.com/640x420.png?text=Kaziranga+Area" alt="Kaziranga area view" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container grid-2">
+        <div>
+          <h2 class="section-title">About Homestay Lodge</h2>
+          <p>Welcome to Homestay Lodge, a simple and cozy stay near Kaziranga in <strong>Diring Chariali (PIN 785609), Golaghat, Assam</strong>. We offer neat, air‑conditioned rooms with attached washrooms—ideal for couples, families, and small groups exploring Kaziranga National Park.</p>
+          <p class="muted">Friendly hosts, easy access to safari booking points, and guidance for local eateries (we do not provide food).</p>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Quick Info</h3>
+          <ul>
+            <li><strong>Address:</strong> Diring Chariali, Kaziranga, Golaghat, Assam 785609</li>
+            <li><strong>Phone:</strong> <a href="tel:+919954997313">+91 9954997313</a>, <a href="tel:+917637937009">+91 7637937009</a></li>
+            <li><strong>Check-in/out:</strong> Flexible (call ahead)</li>
+            <li><strong>Food:</strong> Not provided; eateries nearby</li>
+            <li><strong>Parking:</strong> Available</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rooms & Rates -->
+    <section id="rooms">
+      <div class="container">
+        <h2 class="section-title">Rooms & Rates</h2>
+        <div class="grid-2">
+          <div class="card">
+            <img loading="lazy" src="https://via.placeholder.com/900x600.png?text=Single+Room" alt="Single room with AC and attached washroom" />
+            <h3>Single Room</h3>
+            <p class="muted">Air‑conditioned room with attached washroom. Simple, clean and comfortable stay near Kaziranga.</p>
+            <p class="price">₹2,500 / night</p>
+          </div>
+          <div class="card">
+            <img loading="lazy" src="https://via.placeholder.com/900x600.png?text=Double+Room" alt="Double room with AC and attached washroom" />
+            <h3>Double Room</h3>
+            <p class="muted">Air‑conditioned double room with attached washroom. Perfect for two guests.</p>
+            <p class="price">₹3,000 / night</p>
+          </div>
+        </div>
+        <p class="muted" style="margin-top:12px">Taxes (if any) extra. Food not included. Please call to confirm current availability and seasonal pricing.</p>
+      </div>
+    </section>
+
+    <!-- Amenities -->
+    <section id="amenities">
+      <div class="container">
+        <h2 class="section-title">Amenities</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Air Conditioning</h3>
+            <p class="muted">All rooms are AC for a cool, restful sleep.</p>
+          </div>
+          <div class="card">
+            <h3>Attached Washroom</h3>
+            <p class="muted">Clean, private bathrooms with basic toiletries.</p>
+          </div>
+          <div class="card">
+            <h3>Parking</h3>
+            <p class="muted">On‑site parking available for guests.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery">
+      <div class="container">
+        <h2 class="section-title">Gallery</h2>
+        <div class="hero-grid">
+          <img loading="lazy" src="https://via.placeholder.com/640x420.png?text=Room+Interior" alt="Room interior at Homestay Lodge" />
+          <img loading="lazy" src="https://via.placeholder.com/640x420.png?text=Property+Exterior" alt="Property exterior" />
+          <img loading="lazy" src="https://via.placeholder.com/640x420.png?text=Attached+Washroom" alt="Attached washroom" />
+          <img loading="lazy" src="https://via.placeholder.com/640x420.png?text=Nearby+Kaziranga" alt="Nearby Kaziranga views" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Location / Map -->
+    <section id="location">
+      <div class="container grid-2">
+        <div>
+          <h2 class="section-title">Location</h2>
+          <p>We are located at <strong>Diring Chariali, Kaziranga, Golaghat, Assam (PIN 785609)</strong>—a convenient base for visiting Kaziranga National Park.</p>
+          <p class="muted">Use the map for directions. For help, just call us!</p>
+        </div>
+        <div class="card" style="padding:0; overflow:hidden">
+          <iframe title="Map of Homestay Lodge at Diring Chariali" style="width:100%; height:360px; border:0" loading="lazy"
+            src="https://www.google.com/maps?q=Kaziranga+Diring+Chariali+Golaghat+Assam&output=embed" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Booking -->
+    <section id="contact">
+      <div class="container grid-2">
+        <div>
+          <h2 class="section-title">Contact & Booking</h2>
+          <p>Call us to check availability and book your stay.</p>
+          <p><strong>Phone:</strong> <a href="tel:+919954997313">+91 9954997313</a> &nbsp;|&nbsp; <a href="tel:+917637937009">+91 7637937009</a></p>
+          <p class="muted">Prefer messaging? You can SMS or WhatsApp these numbers.</p>
+        </div>
+        <div class="card">
+          <form name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="alert('Thanks! We\'ll contact you shortly.');">
+            <input type="hidden" name="form-name" value="booking">
+            <p hidden><label>Don’t fill this out: <input name="bot-field"></label></p>
+            <div style="display:grid; gap:12px;">
+              <label>Full Name <br><input name="name" required style="width:100%; padding:12px; border:1px solid #dde5e2; border-radius:10px"></label>
+              <label>Phone / Email <br><input name="contact" required style="width:100%; padding:12px; border:1px solid #dde5e2; border-radius:10px"></label>
+              <label>Check‑in Date <br><input type="date" name="checkin" required style="width:100%; padding:12px; border:1px solid #dde5e2; border-radius:10px"></label>
+              <label>Nights <br><input type="number" min="1" name="nights" required style="width:100%; padding:12px; border:1px solid #dde5e2; border-radius:10px"></label>
+              <label>Room Type <br>
+                <select name="room" required style="width:100%; padding:12px; border:1px solid #dde5e2; border-radius:10px">
+                  <option value="Single Room">Single Room – ₹2,500</option>
+                  <option value="Double Room">Double Room – ₹3,000</option>
+                </select>
+              </label>
+              <label>Message (optional)<br>
+                <textarea name="message" rows="3" style="width:100%; padding:12px; border:1px solid #dde5e2; border-radius:10px"></textarea>
+              </label>
+              <button type="submit" class="cta" style="justify-content:center">Send Booking Request</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; flex-wrap:wrap; gap:18px; align-items:center; justify-content:space-between;">
+      <div>
+        <strong>Homestay Lodge</strong> — Diring Chariali, Kaziranga, Golaghat, Assam 785609
+        <br/>
+        <a href="tel:+919954997313">+91 9954997313</a> • <a href="tel:+917637937009">+91 7637937009</a>
+      </div>
+      <div style="font-size:12px; color:#9bc7b9">© <span id="y"></span> Dipti Retreat Homestay . All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Simple current year
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
